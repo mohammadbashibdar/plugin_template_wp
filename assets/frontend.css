@@ -4,7 +4,7 @@
     /* margin: 0 auto; */
     text-align: center;
     padding: 30px 20px;
-    background: linear-gradient(180deg, #4fdcff 0%, #43a1f4 100%);
+    background: linear-gradient(180deg, #19778e 0%, #e1d4db 100%);
     min-height: 600px;
     /* border-radius: 20px; */
     /* border: black 3px solid; */
@@ -15,27 +15,96 @@
 .pwc-dots{margin-bottom:12px}
 .pwc-dot{display:inline-block;width:10px;height:10px;background:#cbd0e6;border-radius:50%;margin:0 6px}
 .pwc-dot.active{background:#6b7bdc;width:20px;border-radius:12px}
+/* Navigation Container */
 .pwc-actions {
     margin-top: 40px;
     display: flex;
-    flex-direction: row;      /* FORCE horizontal layout */
+    flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    /* padding: 0 20px; */
     width: 100%;
+    gap: 16px;
+    padding: 20px 0 40px;
 }
+
+/* Base Button Styles */
 .pwc-btn {
-    background: #ffffff;
-    color: #333;
+    padding: 14px 32px;
     border: none;
-    padding: 12px 30px;
-    border-radius: 12px;
+    border-radius: 25px;
     font-size: 16px;
+    font-weight: 600;
     cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
     white-space: nowrap;
-    border: solid 2px #000000;
-    cursor:pointer; 
-    font-weight:600; transition:0.3s;
+}
+
+/* Skip Button */
+.pwc-btn-skip {
+    background: transparent;
+    color: #666;
+    flex: 1;
+}
+
+.pwc-btn-skip:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+/* Next Button */
+.pwc-btn-next {
+    background: #19778e;
+    color: #fff;
+    flex: 0.15;
+    box-shadow: 0 4px 15px rgba(155, 89, 182, 0.4);
+}
+
+.pwc-btn-next:hover {
+    background: #065C6F !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(155, 89, 182, 0.5);
+}
+
+/* Back Button */
+.pwc-btn-back {
+  background: #178B70;
+  color: #fff;
+  flex: 1;
+  box-shadow: 0 4px 15px rgba(155, 89, 182, 0.4);
+}
+
+.pwc-btn-back:hover {
+  background: #065C6F !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(155, 89, 182, 0.5);
+}
+
+/* Start Button (for last slide) */
+.pwc-btn-start {
+    background: #9B59B6;
+    color: #fff;
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(155, 89, 182, 0.4);
+}
+
+.pwc-btn-start:hover {
+    background: #8E44AD;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(155, 89, 182, 0.5);
+}
+
+/* Touch support for mobile */
+@media (hover: none) {
+    .pwc-btn:active {
+        transform: scale(0.98);
+    }
+    
+    .pwc-btn-next:active,
+    .pwc-btn-start:active {
+        transform: translateY(0) scale(0.98);
+    }
 }
 .pwc-body {
     flex: 1; /* Grows to fill remaining space */
