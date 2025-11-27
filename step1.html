@@ -1,0 +1,77 @@
+<div class="pwc-body">
+  
+  <!-- Illustration -->
+  <div class="illustration-2">
+    <div class="apartment-building">
+      <div class="building-roof"></div>
+      <div class="building-body">
+        
+        <!-- Floor 4 -->
+        <div class="floor floor-4">
+          <div class="window window-lit"></div>
+          <div class="window"></div>
+          <div class="window window-lit"></div>
+        </div>
+
+        <!-- Floor 3 -->
+        <div class="floor floor-3">
+          <div class="window window-lit"></div>
+          <div class="window window-lit"></div>
+          <div class="window"></div>
+        </div>
+
+        <!-- Floor 2 -->
+        <div class="floor floor-2">
+          <div class="window"></div>
+          <div class="window window-lit"></div>
+          <div class="window window-lit"></div>
+        </div>
+
+        <!-- Floor 1 -->
+        <div class="floor floor-1">
+          <div class="door">
+            <div class="door-handle"></div>
+          </div>
+          <div class="window window-lit"></div>
+        </div>
+
+      </div>
+
+      <div class="building-base"></div>
+    </div>
+
+    <!-- Sun & Clouds -->
+    <div class="sun-icon">☀️</div>
+    <div class="cloud-shape cloud-1"></div>
+    <div class="cloud-shape cloud-2"></div>
+  </div>
+
+
+  <!-- TITLE + CONTENT -->
+  <h2>{{ step.title }}</h2>
+  <p>{{ step.content }}</p>
+
+
+  <!-- OPTIONS SECTION -->
+  <div class="pwc-options">
+    <div 
+      v-for="option in step.options" 
+      :key="option.id" 
+      class="pwc-option-item"
+      @click="$emit('selectOption', option)"
+    >
+      {{ option.label }}
+    </div>
+  </div>
+
+
+  <!-- ACTION BUTTON -->
+  <div class="pwc-actions">
+    <div>
+      <button class="pwc-btn" @click="$emit('next')">
+        Next
+      </button>
+    </div>
+  </div>
+
+</div>

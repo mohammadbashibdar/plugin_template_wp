@@ -1,0 +1,351 @@
+.pwc-outer{max-width:640px;margin:20px auto;padding:18px;border-radius:12px;background:#f6f7fb;text-align:center}
+.pwc-screen {
+    /* max-width: 480px; */
+    /* margin: 0 auto; */
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(180deg, #4fdcff 0%, #43a1f4 100%);
+    min-height: 600px;
+    /* border-radius: 20px; */
+    /* border: black 3px solid; */
+    display: flex;
+    flex-direction: column;
+}
+
+.pwc-dots{margin-bottom:12px}
+.pwc-dot{display:inline-block;width:10px;height:10px;background:#cbd0e6;border-radius:50%;margin:0 6px}
+.pwc-dot.active{background:#6b7bdc;width:20px;border-radius:12px}
+.pwc-actions {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: row;      /* FORCE horizontal layout */
+    align-items: center;
+    justify-content: space-between;
+    /* padding: 0 20px; */
+    width: 100%;
+}
+.pwc-btn {
+    background: #ffffff;
+    color: #333;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    white-space: nowrap;
+    border: solid 2px #000000;
+    cursor:pointer; 
+    font-weight:600; transition:0.3s;
+}
+.pwc-body {
+    flex: 1; /* Grows to fill remaining space */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Or center/align as needed for content inside */
+    overflow-y: auto; /* Optional: scroll if content overflows */
+    color: white;
+}
+
+
+.pwc-dot { display:inline-block; width:12px; height:12px; margin:0 4px; border-radius:50%; background:#ddd; transition:0.3s; }
+.pwc-dot.active { background:#4CAF50; }
+
+
+
+.pwc-user-list-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.pwc-user-card {
+    background: #ffffff;
+    /* width: 360px; */
+    border-radius: 25px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.pwc-user-item {
+    display: flex;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.pwc-user-item:hover {
+    background: #f7f7ff;
+    border-radius: 12px;
+    padding-left: 10px;
+}
+
+.pwc-user-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 14px;
+}
+
+.pwc-user-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pwc-user-info {
+    flex: 1;
+}
+
+.pwc-user-name {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.pwc-user-sub {
+    font-size: 13px;
+    color: #777;
+}
+
+.pwc-user-badge {
+    background: #755efc;
+    color: white;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.pwc-add-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #f5cb2c;
+    border: none;
+    position: absolute;
+    bottom: 150px;
+    right: 40px;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.2s;
+    font-weight: 800;
+    line-height: 2.8em;
+}
+
+.pwc-add-btn:hover {
+    transform: scale(1.08);
+}
+
+/* Dialog */
+.pwc-dialog-backdrop {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.pwc-dialog {
+    background: white;
+    padding: 25px;
+    width: 320px;
+    border-radius: 18px;
+    margin: 120px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.pwc-dialog h3 {
+    margin-bottom: 15px;
+}
+
+.pwc-dialog input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.pwc-dialog-save {
+    background: #755efc;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.pwc-dialog-cancel {
+    background: #eee;
+    color: #444;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Container */
+.illustration-2 {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 100%;
+    padding-bottom: 40px;
+  }
+  
+  /* Building */
+  .apartment-building {
+    position: relative;
+    z-index: 2;
+    animation: buildingFloat 4s ease-in-out infinite;
+  }
+  
+  /* Roof */
+  .building-roof {
+    width: 200px;
+    height: 30px;
+    background: linear-gradient(135deg, #8B4513, #A0522D);
+    clip-path: polygon(0% 100%, 5% 0%, 95% 0%, 100% 100%);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+  
+  /* Body */
+  .building-body {
+    width: 200px;
+    height: 280px;
+    background: linear-gradient(135deg, #D3D3D3, #C0C0C0);
+    border-top: none;
+    border: 3px solid #A9A9A9;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    position: relative;
+  }
+  
+  /* Floors */
+  .floor {
+    width: 100%;
+    height: 25%;
+    padding: 8px 12px;
+    border-bottom: 2px solid #A9A9A9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .floor-1 { border-bottom: none; }
+  
+  /* Windows */
+  .window {
+    width: 35px;
+    height: 45px;
+    background: #1a1a2e;
+    border: 2px solid #2C2C54;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  
+  .window-lit {
+    background: #FFD700;
+    border-color: #FFA500;
+    box-shadow: 0 0 15px rgba(255,215,0,0.6), inset 0 0 10px rgba(255,255,255,0.3);
+    animation: windowGlow 2s ease-in-out infinite;
+  }
+  
+  /* Crosshair inside window */
+  .window::before, .window::after {
+    content: '';
+    position: absolute;
+    background: #2C2C54;
+  }
+  
+  .window::before { height: 2px; width: 100%; top: 50%; left: 0; }
+  .window::after { width: 2px; height: 100%; top: 0; left: 50%; }
+  
+  /* Door */
+  .door {
+    width: 50px;
+    height: 70px;
+    background: linear-gradient(135deg, #654321, #8B4513);
+    border: 3px solid #3E2723;
+    border-radius: 4px 4px 0 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    position: relative;
+  }
+  
+  .door-handle {
+    width: 8px;
+    height: 8px;
+    background: #FFD700;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    transform: translateY(-50%);
+    box-shadow: 0 0 8px rgba(255,215,0,0.8);
+  }
+  
+  /* Base */
+  .building-base {
+    width: 220px;
+    height: 15px;
+    background: linear-gradient(135deg, #696969, #808080);
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+  
+  /* Sun */
+  .sun-icon {
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    font-size: 50px;
+    z-index: 3;
+    filter: drop-shadow(0 5px 15px rgba(255,215,0,0.6));
+    animation: sunRotate 8s linear infinite;
+  }
+  
+  /* Clouds */
+  .cloud-shape {
+    position: absolute;
+    background: #fff;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    z-index: 1;
+  }
+  
+  .cloud-1 { top: 15%; left: 5%; width: 70px; height: 45px; animation: cloudFloat 6s ease-in-out infinite 0s; }
+  .cloud-2 { top: 25%; right: 8%; width: 60px; height: 40px; animation: cloudFloat 6s ease-in-out infinite 2s; }
+  
+  /* Animations */
+  @keyframes buildingFloat {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+  }
+  
+  @keyframes windowGlow {
+    0%, 100% { box-shadow: 0 0 15px rgba(255,215,0,0.6), inset 0 0 10px rgba(255,255,255,0.3); }
+    50% { box-shadow: 0 0 25px rgba(255,215,0,0.9), inset 0 0 15px rgba(255,255,255,0.5); }
+  }
+  
+  @keyframes sunRotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  @keyframes cloudFloat {
+    0% { transform: translateX(0) translateY(0); }
+    33% { transform: translateX(10px) translateY(-5px); }
+    66% { transform: translateX(-5px) translateY(5px); }
+    100% { transform: translateX(0) translateY(0); }
+  }
+  
